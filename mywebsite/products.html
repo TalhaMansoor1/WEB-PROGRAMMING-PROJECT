@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gamerz · Massive Product Catalog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <div class="logo">
+          <span class="logo-mark">GZ</span>
+          Gamerz
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Product Catalog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart (<span data-cart-count>0</span>)</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="badge">FULL CATALOG</p>
+          <h1>80+ accessories organized by category</h1>
+          <p>
+            This page renders twenty headphones, twenty mice, twenty keyboards, twenty graphics cards, and a bonus section of
+            extra gear. Every card includes a Google/Unsplash image, a two-line description, and an Add to Cart button that feeds
+            into the shared cart page.
+          </p>
+          <div class="cta-row">
+            <button class="btn btn-primary" onclick="location.href='headphones.html'">Headphones only</button>
+            <button class="btn btn-primary" onclick="location.href='mice.html'">Mice only</button>
+            <button class="btn btn-primary" onclick="location.href='keyboards.html'">Keyboards only</button>
+            <button class="btn btn-primary" onclick="location.href='gpus.html'">Graphics cards only</button>
+          </div>
+          <div class="cta-row">
+            <button class="btn btn-primary" onclick="location.href='cart.html'">View cart</button>
+            <button class="btn" onclick="location.href='payment.html'">Go to payment</button>
+          </div>
+        </div>
+        <div class="info-block">
+          <h3>Teacher ready</h3>
+          <p>
+            Each section is generated from a clear JavaScript array so you can explain the logic: data → template → add-to-cart
+            attributes. Scroll through the entire page to show how responsive cards wrap on tablets and phones.
+          </p>
+        </div>
+      </section>
+
+      <section class="info-block">
+        <h2>Scroll through every category</h2>
+        <p>
+          Use the navigation anchors to jump quickly: <a href="#headphones">Headphones</a>, <a href="#mice">Mice</a>,
+          <a href="#keyboards">Keyboards</a>, <a href="#gpus">Graphics Cards</a>, <a href="#extras">Extra Gear</a>.
+        </p>
+        <p>
+          Hovering over a card reveals the glow effect, proving the sci-fi theme is consistent. All buttons connect back to the
+          shared cart system described on the home page.
+        </p>
+      </section>
+
+      <div data-catalog>
+        <p>Loading the Gamerz catalog…</p>
+      </div>
+      <noscript>
+        <p class="empty-cart">Enable JavaScript to render the full catalog with product cards and cart buttons.</p>
+      </noscript>
+    </main>
+
+    <footer>
+      <p>&copy; <span data-year></span> Gamerz</p>
+      <p class="site-credit">This website is made by TALHA MANSOOR</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

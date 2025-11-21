@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>About Gamerz</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <div class="logo">
+          <span class="logo-mark">GZ</span>
+          Gamerz
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Product Catalog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.php">Contact</a></li>
+            <li><a href="cart.html">Cart (<span data-cart-count>0</span>)</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="badge">OUR STORY</p>
+          <h1>Why Gamerz exists</h1>
+          <p>
+            Gamerz started as a class demo: a sci-fi themed shop that proves you can mix PHP structure, HTML content, CSS themes,
+            and JavaScript interactions without complicated frameworks. The mission is to help students showcase clean UI while
+            keeping the code short enough to review in a presentation.
+          </p>
+          <div class="cta-row">
+            <button class="btn btn-primary" onclick="location.href='products.html'">Explore catalog</button>
+            <button class="btn" onclick="location.href='contact.php'">Talk to us</button>
+          </div>
+        </div>
+        <div class="info-block">
+          <h3>Build pillars</h3>
+          <p>
+            <strong>Clarity:</strong> Every file is small and well-labeled.<br />
+            <strong>Consistency:</strong> Shared navigation, buttons, and cards make each page feel connected.<br />
+            <strong>Confidence:</strong> A working cart and payment simulation shows you understand client-side logic.
+          </p>
+        </div>
+      </section>
+
+      <section class="info-block">
+        <h2>What’s inside the code?</h2>
+        <ul style="list-style:disc; padding-left:1.2rem; line-height:1.7; color:var(--muted);">
+          <li><strong>style.css</strong> controls the neon gradient theme, cards, forms, and the footer credit.</li>
+          <li>
+            <strong>script.js</strong> stores cart data in <code>localStorage</code>, builds the 80+ product cards, and updates the
+            cart total.
+          </li>
+          <li><strong>payment.html</strong> demonstrates a mock gateway; it accepts any numbers and routes to a thank-you page.</li>
+          <li>
+            <strong>cart.html</strong> acts like a dashboard, proving that the “Add to Cart” buttons do something tangible.
+          </li>
+        </ul>
+      </section>
+
+      <section class="info-block">
+        <h2>Presentation timeline</h2>
+        <p>
+          Use this outline when speaking with your professor or classmates. It mirrors the flow of the site so you can scroll and
+          explain simultaneously.
+        </p>
+        <ol style="margin-left:1.2rem; line-height:1.7; color:var(--muted);">
+          <li>Show the home hero and explain the sticky navigation + cart counter.</li>
+          <li>Click through the featured products and demonstrate the alert + counter update.</li>
+          <li>Jump to the catalog page to highlight the large dataset and hover effects.</li>
+          <li>Open the cart to prove persistence, then continue to the payment and thank-you screens.</li>
+        </ol>
+      </section>
+
+      <section class="info-block">
+        <h2>Need adjustments?</h2>
+        <p>
+          Swap out images, recalculate prices, or translate the copy—everything is stored in easy-to-edit arrays. If you want to
+          demonstrate PHP includes, rename <code>index.php</code> to load the same markup and keep the HTML files as templates.
+        </p>
+        <div class="cta-row">
+          <button class="btn btn-primary" onclick="location.href='payment.html'">Show payment demo</button>
+          <button class="btn" onclick="location.href='cart.html'">Show cart demo</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span data-year></span> Gamerz</p>
+      <p class="site-credit">This website is made by TALHA MANSOOR</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

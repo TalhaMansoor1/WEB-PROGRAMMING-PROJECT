@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gamerz · Headphones Catalog</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <div class="logo">
+          <span class="logo-mark">GZ</span>
+          Gamerz
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Product Catalog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart (<span data-cart-count>0</span>)</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="badge">HEADPHONE LAB</p>
+          <h1>Twenty immersive headsets</h1>
+          <p>
+            Every entry below mixes spatial audio, ANC, and breathable ear cushions that you can talk through in your
+            presentation. Use the buttons to hop across categories or add a few models to the cart for a live demo.
+          </p>
+          <div class="cta-row">
+            <button class="btn btn-primary" onclick="location.href='mice.html'">See gaming mice</button>
+            <button class="btn" onclick="location.href='products.html'">Back to full catalog</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="category-section">
+        <div class="category-header">
+          <h2>All headphones</h2>
+          <p>Scroll through the complete set of 20 models. Hover to see the glow effect and click add to cart to prove state.</p>
+        </div>
+        <div class="catalog-grid" data-category-page="headphones"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span data-year></span> Gamerz</p>
+      <p class="site-credit">This website is made by TALHA MANSOOR</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
+
+

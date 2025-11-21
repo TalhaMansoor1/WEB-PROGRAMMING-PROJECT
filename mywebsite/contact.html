@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Optional button styling -->
+  <style>
+    .btn-home {
+      margin-top: 1.5rem;
+      padding: 10px 18px;
+      background: #081c4b;
+      color: white;
+      border: 1px solid #2954d1;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .btn-home:hover {
+      background: #183a85;
+    }
+  </style>
+</head>
+<body>
+  <main class="contact-container">
+    <h1>Contact Us</h1>
+
+    <!-- Contact Form -->
+    <form data-contact-form id="contact-form">
+      <label>
+        Name
+        <input type="text" name="name" placeholder="Your Name">
+      </label>
+
+      <label>
+        Email
+        <input type="email" name="email" placeholder="you@example.com" required>
+      </label>
+
+      <label>
+        Message
+        <textarea name="message" rows="4" placeholder="Your message..." required></textarea>
+      </label>
+
+      <small data-contact-message></small>
+      <button type="submit">Send Message</button>
+    </form>
+
+    <hr style="margin: 2rem 0;">
+
+    <!-- Subscribe Form -->
+    <h2>Subscribe</h2>
+    <form data-subscribe-form id="subscribe-form">
+      <input type="email" name="email" placeholder="you@example.com" required>
+      <small data-subscribe-message></small>
+      <button type="submit">Subscribe</button>
+    </form>
+
+    <!-- 🔙 Back to Home Button -->
+    <button onclick="location.href='index.html'" class="btn-home">Back to Home</button>
+  </main>
+
+  <!-- JavaScript -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const contactForm = document.querySelector("[data-contact-form]");
+      if (contactForm) contactForm.addEventListener("submit", handleContactSubmit);
+
+      const subscribeForm = document.querySelector("[data-subscribe-form]");
+      if (subscribeForm) subscribeForm.addEventListener("submit", handleSubscribeSubmit);
+    });
+
+    function handleContactSubmit(event) {
+      event.preventDefault();
+      const form = event.target;
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+      const message = form.message.value.trim();
+      const feedback = form.querySelector("[data-contact-message]");
+
+      if (!email || !message || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        feedback.textContent = "Please enter a valid email and message.";
+        feedback.style.color = "red";
+        return;
+      }
+
+      feedback.textContent = "Sending...";
+      feedback.style.color = "white";
+
+      fetch("contact_submit.php", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({ name, email, message }),
+      })
+        .then((response) => response.json())
+        .then((data) => {
+          feedback.style.color = data.success ? "lightgreen" : "red";
+          feedback.textContent = data.message || "Unexpected error.";
+          if (data.success) form.reset();
+        })
+        .catch(() => {
+          feedback.textContent = "Network error. Please try again.";
+          feedback.style.color = "red";
+        });
+    }
+
+    function handleSubscribeSubmit(event) {
+      event.preventDefault();
+      const form = event.target;
+      const email = form.email.value.trim();
+      const feedback = form.querySelector("[data-subscribe-message]");
+
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        feedback.textContent = "Please enter a valid email.";
+        feedback.style.color = "red";
+        return;
+      }
+
+      feedback.textContent = "Subscribing...";
+      feedback.style.color = "white";
+
+      fetch("subscribe.php", {
+        method: "POST",
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams({ email }),
+      })
+        .then((response) => response.json())
+        .then((data) => {
+          feedback.style.color = data.success ? "lightgreen" : "red";
+          feedback.textContent = data.message || "Unexpected error.";
+          if (data.success) form.reset();
+        })
+        .catch(() => {
+          feedback.textContent = "Network error. Please try again.";
+          feedback.style.color = "red";
+        });
+    }
+  </script>
+</body>
+</html>

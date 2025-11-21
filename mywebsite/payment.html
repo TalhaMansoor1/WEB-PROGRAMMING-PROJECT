@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gamerz Payment Test</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <div class="logo">
+          <span class="logo-mark">GZ</span>
+          Gamerz
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Product Catalog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart (<span data-cart-count>0</span>)</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="page-shell">
+      <form class="form-card" action="thankyou.html" method="get">
+        <h1>Payment Test Form</h1>
+        <p style="color:var(--muted); margin-bottom:1rem;">
+          Demo only: enter any random numbers to experience the flow. Clicking submit redirects to the thank-you screen—no real
+          charges or gateways involved.
+        </p>
+        <label for="name">Cardholder Name</label>
+        <input id="name" name="name" type="text" placeholder="Alex Gamer" required />
+
+        <label for="number">Card Number</label>
+        <input id="number" name="number" type="text" placeholder="1234 5678 9012 3456" required />
+
+        <label for="exp">Expiry Date</label>
+        <input id="exp" name="exp" type="text" placeholder="08/30" required />
+
+        <label for="cvv">CVV</label>
+        <input id="cvv" name="cvv" type="text" placeholder="123" required />
+
+        <button class="btn btn-primary" type="submit">Submit</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; <span data-year></span> Gamerz</p>
+      <p class="site-credit">This website is made by TALHA MANSOOR</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

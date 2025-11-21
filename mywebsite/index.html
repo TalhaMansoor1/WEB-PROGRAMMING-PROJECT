@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gamerz · Ultimate PC Gear Destination</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="nav-bar">
+        <div class="logo">
+          <span class="logo-mark">GZ</span>
+          Gamerz
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Product Catalog</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="cart.html">Cart (<span data-cart-count>0</span>)</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="badge">PC ACCESSORIES</p>
+          <h1>Your Ultimate PC Gear Destination</h1>
+          <p>
+            Gamerz keeps the code simple and the visuals bold. Every section is easy to present to your professor while still
+            looking like a professional storefront—with real imagery, CTA buttons, and a functional cart simulator.
+          </p>
+          <div class="cta-row">
+            <button class="btn btn-primary" onclick="location.href='products.html'">Browse full catalog</button>
+            <button class="btn" onclick="location.href='contact.html'">Contact us</button>
+          </div>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?auto=format&fit=crop&w=900&q=80"
+          alt="Futuristic PC setup"
+          loading="lazy"
+        />
+      </section>
+
+      <section class="category-preview" data-preview="headphones">
+        <div class="category-header">
+          <div>
+            <h2>Headphones</h2>
+            <p>Spatial surround, ANC, and breathable ear cups tuned for marathon labs or ranked scrims.</p>
+          </div>
+          <button class="btn btn-primary" onclick="location.href='headphones.html'">View more</button>
+        </div>
+        <div class="catalog-grid" data-preview-grid="headphones"></div>
+      </section>
+
+      <section class="category-preview" data-preview="mice">
+        <div class="category-header">
+          <div>
+            <h2>Gaming mice</h2>
+            <p>Adjustable DPI ladders, PTFE glide feet, and tri-mode connectivity for crisp aim on any setup.</p>
+          </div>
+          <button class="btn btn-primary" onclick="location.href='mice.html'">View more</button>
+        </div>
+        <div class="catalog-grid" data-preview-grid="mice"></div>
+      </section>
+
+      <section class="category-preview" data-preview="keyboards">
+        <div class="category-header">
+          <div>
+            <h2>Mechanical keyboards</h2>
+            <p>Gasket-mount plates, foam dampening, and per-key RGB so you can demo custom layouts with ease.</p>
+          </div>
+          <button class="btn btn-primary" onclick="location.href='keyboards.html'">View more</button>
+        </div>
+        <div class="catalog-grid" data-preview-grid="keyboards"></div>
+      </section>
+
+      <section class="category-preview" data-preview="gpus">
+        <div class="category-header">
+          <div>
+            <h2>Graphics cards</h2>
+            <p>Triple-fan cooling, ray tracing cores, and reinforced backplates for streamers and creators.</p>
+          </div>
+          <button class="btn btn-primary" onclick="location.href='gpus.html'">View more</button>
+        </div>
+        <div class="catalog-grid" data-preview-grid="gpus"></div>
+      </section>
+
+      <section class="info-block">
+        <h2>How the Cart Works</h2>
+        <p>
+          Click “Add to Cart” on any product. A lightweight script stores the item locally and updates the Cart link in the
+          header. When you open the dedicated Cart page, you will either see “Cart is empty” or a list of every product you’ve
+          added with totals and remove buttons.
+        </p>
+        <p>Decoded instructions are written in plain comments inside <code>script.js</code> so you can explain each step.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" onclick="location.href='cart.html'">Open cart page</button>
+          <button class="btn" onclick="location.href='payment.html'">Test payment flow</button>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Contact Gamerz</h2>
+        <p>Email: <a href="mailto:talhasamee2002@gmail.com">talhasamee2002@gmail.com</a></p>
+        <p>Phone: +1 (555) 987-6543 · Address: 42 Neon Street, Digital City</p>
+        <p>Need more details? Our full contact page includes a form, office hours, and links.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" onclick="location.href='contact.html'">Visit contact page</button>
+          <button class="btn" onclick="location.href='products.html'">Jump to full catalog</button>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; <span data-year></span> Gamerz · Demo ecommerce concept</p>
+      <p class="site-credit">This website is made by TALHA MANSOOR</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
